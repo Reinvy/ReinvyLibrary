@@ -161,6 +161,7 @@ Di bawah ini adalah daftar semua materi yang tersedia di perpustakaan, diperbaru
 | [Silabus Rekayasa Sistem Terdistribusi Go](backend/golang/syllabi/golang-distributed-systems-syllabus.md) | Syllabus | Advanced | [EN](backend/golang/syllabi/golang-distributed-systems-syllabus.md) \| [ID](backend/golang/syllabi/golang-distributed-systems-syllabus_id.md) |
 | [Silabus Rekayasa Analisis Statis dan Verifikasi Go](backend/golang/syllabi/golang-static-analysis-and-verification-syllabus.md) | Syllabus | Advanced | [EN](backend/golang/syllabi/golang-static-analysis-and-verification-syllabus.md) \| [ID](backend/golang/syllabi/golang-static-analysis-and-verification-syllabus_id.md) |
 | [Cheat Sheet Testing Go](backend/golang/cheatsheets/golang-testing-cheatsheet.md) | Cheatsheet | Intermediate | [EN](backend/golang/cheatsheets/golang-testing-cheatsheet.md) \| [ID](backend/golang/cheatsheets/golang-testing-cheatsheet_id.md) |
+| [Instrumentasi Layanan Go dengan OpenTelemetry](backend/golang/tutorials/instrumenting-go-services-with-opentelemetry.md) | Tutorial | Intermediate | [EN](backend/golang/tutorials/instrumenting-go-services-with-opentelemetry.md) \| [ID](backend/golang/tutorials/instrumenting-go-services-with-opentelemetry_id.md) |
 
 #### 🏷️ Laravel
 

@@ -161,6 +161,7 @@ Below is the dynamically updated list of all materials available in the library:
 | [Go Distributed Systems Engineering Syllabus](backend/golang/syllabi/golang-distributed-systems-syllabus.md) | Syllabus | Advanced | [EN](backend/golang/syllabi/golang-distributed-systems-syllabus.md) \| [ID](backend/golang/syllabi/golang-distributed-systems-syllabus_id.md) |
 | [Go Static Analysis and Verification Engineering Syllabus](backend/golang/syllabi/golang-static-analysis-and-verification-syllabus.md) | Syllabus | Advanced | [EN](backend/golang/syllabi/golang-static-analysis-and-verification-syllabus.md) \| [ID](backend/golang/syllabi/golang-static-analysis-and-verification-syllabus_id.md) |
 | [Go Testing Cheatsheet](backend/golang/cheatsheets/golang-testing-cheatsheet.md) | Cheatsheet | Intermediate | [EN](backend/golang/cheatsheets/golang-testing-cheatsheet.md) \| [ID](backend/golang/cheatsheets/golang-testing-cheatsheet_id.md) |
+| [Instrumenting Go Services with OpenTelemetry](backend/golang/tutorials/instrumenting-go-services-with-opentelemetry.md) | Tutorial | Intermediate | [EN](backend/golang/tutorials/instrumenting-go-services-with-opentelemetry.md) \| [ID](backend/golang/tutorials/instrumenting-go-services-with-opentelemetry_id.md) |
 
 #### 🏷️ Laravel
 
