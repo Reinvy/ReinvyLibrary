@@ -614,6 +614,7 @@ Di bawah ini adalah daftar semua materi yang tersedia di perpustakaan, diperbaru
 | [Redis Security Cheatsheet](database/redis/cheatsheets/redis-security-cheatsheet.md) | Cheatsheet | Advanced | [EN](database/redis/cheatsheets/redis-security-cheatsheet.md) \| [ID](database/redis/cheatsheets/redis-security-cheatsheet_id.md) |
 | [Membangun Sistem Berbasis Event dengan Redis Streams](database/redis/tutorials/redis-streams-event-driven-architecture.md) | Tutorial | Intermediate | [EN](database/redis/tutorials/redis-streams-event-driven-architecture.md) \| [ID](database/redis/tutorials/redis-streams-event-driven-architecture_id.md) |
 | [Panduan Transaksi, Pipelining, dan Atomisitas Redis](database/redis/guides/redis-transactions-pipelining-and-atomicity-guide.md) | Guide | Advanced | [EN](database/redis/guides/redis-transactions-pipelining-and-atomicity-guide.md) \| [ID](database/redis/guides/redis-transactions-pipelining-and-atomicity-guide_id.md) |
+| [Panduan Migrasi dan Upgrade Redis Tanpa Downtime](database/redis/guides/redis-zero-downtime-migration-and-upgrade-guide.md) | Guide | Advanced | [EN](database/redis/guides/redis-zero-downtime-migration-and-upgrade-guide.md) \| [ID](database/redis/guides/redis-zero-downtime-migration-and-upgrade-guide_id.md) |
 
 #### 🏷️ Mongodb
 
