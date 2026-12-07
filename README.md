@@ -614,6 +614,7 @@ Below is the dynamically updated list of all materials available in the library:
 | [Redis Security Cheatsheet](database/redis/cheatsheets/redis-security-cheatsheet.md) | Cheatsheet | Advanced | [EN](database/redis/cheatsheets/redis-security-cheatsheet.md) \| [ID](database/redis/cheatsheets/redis-security-cheatsheet_id.md) |
 | [Building an Event-Driven System with Redis Streams](database/redis/tutorials/redis-streams-event-driven-architecture.md) | Tutorial | Intermediate | [EN](database/redis/tutorials/redis-streams-event-driven-architecture.md) \| [ID](database/redis/tutorials/redis-streams-event-driven-architecture_id.md) |
 | [Redis Transactions, Pipelining, and Atomicity Guide](database/redis/guides/redis-transactions-pipelining-and-atomicity-guide.md) | Guide | Advanced | [EN](database/redis/guides/redis-transactions-pipelining-and-atomicity-guide.md) \| [ID](database/redis/guides/redis-transactions-pipelining-and-atomicity-guide_id.md) |
+| [Redis Zero-Downtime Migration and Upgrade Guide](database/redis/guides/redis-zero-downtime-migration-and-upgrade-guide.md) | Guide | Advanced | [EN](database/redis/guides/redis-zero-downtime-migration-and-upgrade-guide.md) \| [ID](database/redis/guides/redis-zero-downtime-migration-and-upgrade-guide_id.md) |
 
 #### 🏷️ Mongodb
 
