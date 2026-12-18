@@ -383,6 +383,7 @@ Below is the dynamically updated list of all materials available in the library:
 
 | Topic | Format | Difficulty | Available Languages |
 | :--- | :--- | :--- | :--- |
+| [Building a Bluetooth Low Energy Companion App with Flutter](mobile/flutter/tutorials/building-ble-companion-app-with-flutter.md) | Tutorial | Advanced | [EN](mobile/flutter/tutorials/building-ble-companion-app-with-flutter.md) \| [ID](mobile/flutter/tutorials/building-ble-companion-app-with-flutter_id.md) |
 | [Building an E-Commerce App with Flutter](mobile/flutter/tutorials/building-ecommerce-app-with-flutter.md) | Tutorial | Intermediate | [EN](mobile/flutter/tutorials/building-ecommerce-app-with-flutter.md) \| [ID](mobile/flutter/tutorials/building-ecommerce-app-with-flutter_id.md) |
 | [Building a Music Player App with Flutter](mobile/flutter/tutorials/building-music-player-app-with-flutter.md) | Tutorial | Intermediate | [EN](mobile/flutter/tutorials/building-music-player-app-with-flutter.md) \| [ID](mobile/flutter/tutorials/building-music-player-app-with-flutter_id.md) |
 | [Building an Offline-First Notes App with Flutter and Drift](mobile/flutter/tutorials/building-offline-first-notes-app-with-flutter-and-drift.md) | Tutorial | Advanced | [EN](mobile/flutter/tutorials/building-offline-first-notes-app-with-flutter-and-drift.md) \| [ID](mobile/flutter/tutorials/building-offline-first-notes-app-with-flutter-and-drift_id.md) |
