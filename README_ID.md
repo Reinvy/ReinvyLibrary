@@ -523,6 +523,7 @@ Di bawah ini adalah daftar semua materi yang tersedia di perpustakaan, diperbaru
 | Topik | Format | Kesulitan | Bahasa Tersedia |
 | :--- | :--- | :--- | :--- |
 | [Silabus Lanjutan Internals PM2 dan Keandalan Produksi](devops/pm2/syllabi/advanced-pm2-syllabus.md) | Syllabus | Advanced | [EN](devops/pm2/syllabi/advanced-pm2-syllabus.md) \| [ID](devops/pm2/syllabi/advanced-pm2-syllabus_id.md) |
+| [Men-deploy Aplikasi ESM dan TypeScript dengan PM2](devops/pm2/tutorials/deploying-esm-and-typescript-applications-with-pm2.md) | Tutorial | Advanced | [EN](devops/pm2/tutorials/deploying-esm-and-typescript-applications-with-pm2.md) \| [ID](devops/pm2/tutorials/deploying-esm-and-typescript-applications-with-pm2_id.md) |
 | [Mengelola Aplikasi Node.js dengan PM2](devops/pm2/tutorials/managing-node-js-applications-with-pm2.md) | Tutorial | Intermediate | [EN](devops/pm2/tutorials/managing-node-js-applications-with-pm2.md) \| [ID](devops/pm2/tutorials/managing-node-js-applications-with-pm2_id.md) |
 | [Silabus Rekayasa Beban Kerja AI dengan PM2](devops/pm2/syllabi/pm2-ai-workload-engineering-syllabus.md) | Syllabus | Advanced | [EN](devops/pm2/syllabi/pm2-ai-workload-engineering-syllabus.md) \| [ID](devops/pm2/syllabi/pm2-ai-workload-engineering-syllabus_id.md) |
 | [Menjalankan Worker Job Latar Belakang dengan PM2](devops/pm2/tutorials/pm2-background-job-workers.md) | Tutorial | Advanced | [EN](devops/pm2/tutorials/pm2-background-job-workers.md) \| [ID](devops/pm2/tutorials/pm2-background-job-workers_id.md) |

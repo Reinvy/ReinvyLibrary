@@ -523,6 +523,7 @@ Below is the dynamically updated list of all materials available in the library:
 | Topic | Format | Difficulty | Available Languages |
 | :--- | :--- | :--- | :--- |
 | [Advanced PM2 Internals and Production Reliability Syllabus](devops/pm2/syllabi/advanced-pm2-syllabus.md) | Syllabus | Advanced | [EN](devops/pm2/syllabi/advanced-pm2-syllabus.md) \| [ID](devops/pm2/syllabi/advanced-pm2-syllabus_id.md) |
+| [Deploying ESM and TypeScript Applications with PM2](devops/pm2/tutorials/deploying-esm-and-typescript-applications-with-pm2.md) | Tutorial | Advanced | [EN](devops/pm2/tutorials/deploying-esm-and-typescript-applications-with-pm2.md) \| [ID](devops/pm2/tutorials/deploying-esm-and-typescript-applications-with-pm2_id.md) |
 | [Managing Node.js Applications with PM2](devops/pm2/tutorials/managing-node-js-applications-with-pm2.md) | Tutorial | Intermediate | [EN](devops/pm2/tutorials/managing-node-js-applications-with-pm2.md) \| [ID](devops/pm2/tutorials/managing-node-js-applications-with-pm2_id.md) |
 | [PM2 AI Workload Engineering Syllabus](devops/pm2/syllabi/pm2-ai-workload-engineering-syllabus.md) | Syllabus | Advanced | [EN](devops/pm2/syllabi/pm2-ai-workload-engineering-syllabus.md) \| [ID](devops/pm2/syllabi/pm2-ai-workload-engineering-syllabus_id.md) |
 | [Running Background Job Workers with PM2](devops/pm2/tutorials/pm2-background-job-workers.md) | Tutorial | Advanced | [EN](devops/pm2/tutorials/pm2-background-job-workers.md) \| [ID](devops/pm2/tutorials/pm2-background-job-workers_id.md) |
