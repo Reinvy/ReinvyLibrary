@@ -244,6 +244,7 @@ Below is the dynamically updated list of all materials available in the library:
 | [Bun Test Runner and Testing Best Practices Guide](backend/bun/guides/bun-test-runner-and-testing-guide.md) | Guide | Advanced | [EN](backend/bun/guides/bun-test-runner-and-testing-guide.md) \| [ID](backend/bun/guides/bun-test-runner-and-testing-guide_id.md) |
 | [Bun Worker Threads and Parallelism Guide](backend/bun/guides/bun-worker-threads-and-parallelism-guide.md) | Guide | Advanced | [EN](backend/bun/guides/bun-worker-threads-and-parallelism-guide.md) \| [ID](backend/bun/guides/bun-worker-threads-and-parallelism-guide_id.md) |
 | [Bun Workspaces Monorepo Cheatsheet](backend/bun/cheatsheets/bun-workspaces-monorepo-cheatsheet.md) | Cheatsheet | Intermediate | [EN](backend/bun/cheatsheets/bun-workspaces-monorepo-cheatsheet.md) \| [ID](backend/bun/cheatsheets/bun-workspaces-monorepo-cheatsheet_id.md) |
+| [Calling Native Libraries with Bun FFI](backend/bun/tutorials/calling-native-libraries-with-bun-ffi.md) | Tutorial | Advanced | [EN](backend/bun/tutorials/calling-native-libraries-with-bun-ffi.md) \| [ID](backend/bun/tutorials/calling-native-libraries-with-bun-ffi_id.md) |
 | [Getting Started with Bun](backend/bun/tutorials/getting-started-with-bun.md) | Tutorial | Beginner | [EN](backend/bun/tutorials/getting-started-with-bun.md) \| [ID](backend/bun/tutorials/getting-started-with-bun_id.md) |
 
 ### 📁 Frontend

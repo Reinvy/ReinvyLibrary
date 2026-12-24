@@ -244,6 +244,7 @@ Di bawah ini adalah daftar semua materi yang tersedia di perpustakaan, diperbaru
 | [Panduan Test Runner Bun dan Praktik Terbaik Pengujian](backend/bun/guides/bun-test-runner-and-testing-guide.md) | Guide | Advanced | [EN](backend/bun/guides/bun-test-runner-and-testing-guide.md) \| [ID](backend/bun/guides/bun-test-runner-and-testing-guide_id.md) |
 | [Panduan Worker Threads dan Paralelisme Bun](backend/bun/guides/bun-worker-threads-and-parallelism-guide.md) | Guide | Advanced | [EN](backend/bun/guides/bun-worker-threads-and-parallelism-guide.md) \| [ID](backend/bun/guides/bun-worker-threads-and-parallelism-guide_id.md) |
 | [Cheat Sheet Monorepo Bun Workspaces](backend/bun/cheatsheets/bun-workspaces-monorepo-cheatsheet.md) | Cheatsheet | Intermediate | [EN](backend/bun/cheatsheets/bun-workspaces-monorepo-cheatsheet.md) \| [ID](backend/bun/cheatsheets/bun-workspaces-monorepo-cheatsheet_id.md) |
+| [Memanggil Library Native dengan Bun FFI](backend/bun/tutorials/calling-native-libraries-with-bun-ffi.md) | Tutorial | Advanced | [EN](backend/bun/tutorials/calling-native-libraries-with-bun-ffi.md) \| [ID](backend/bun/tutorials/calling-native-libraries-with-bun-ffi_id.md) |
 | [Memulai dengan Bun](backend/bun/tutorials/getting-started-with-bun.md) | Tutorial | Beginner | [EN](backend/bun/tutorials/getting-started-with-bun.md) \| [ID](backend/bun/tutorials/getting-started-with-bun_id.md) |
 
 ### 📁 Frontend
