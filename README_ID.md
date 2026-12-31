@@ -311,6 +311,7 @@ Di bawah ini adalah daftar semua materi yang tersedia di perpustakaan, diperbaru
 
 | Topik | Format | Kesulitan | Bahasa Tersedia |
 | :--- | :--- | :--- | :--- |
+| [Membangun Component Library Vue 3 yang Aksesibel](frontend/vuejs/tutorials/building-accessible-component-library-vuejs.md) | Tutorial | Advanced | [EN](frontend/vuejs/tutorials/building-accessible-component-library-vuejs.md) \| [ID](frontend/vuejs/tutorials/building-accessible-component-library-vuejs_id.md) |
 | [Membangun Dashboard Admin dengan Vue.js](frontend/vuejs/tutorials/building-admin-dashboard-with-vuejs.md) | Tutorial | Intermediate | [EN](frontend/vuejs/tutorials/building-admin-dashboard-with-vuejs.md) \| [ID](frontend/vuejs/tutorials/building-admin-dashboard-with-vuejs_id.md) |
 | [Membangun Toko E-Commerce dengan Vue 3 dan Pinia](frontend/vuejs/tutorials/building-ecommerce-storefront-vuejs-pinia.md) | Tutorial | Advanced | [EN](frontend/vuejs/tutorials/building-ecommerce-storefront-vuejs-pinia.md) \| [ID](frontend/vuejs/tutorials/building-ecommerce-storefront-vuejs-pinia_id.md) |
 | [Membangun PWA Offline-First dengan Vue.js 3](frontend/vuejs/tutorials/building-offline-first-pwa-with-vuejs.md) | Tutorial | Advanced | [EN](frontend/vuejs/tutorials/building-offline-first-pwa-with-vuejs.md) \| [ID](frontend/vuejs/tutorials/building-offline-first-pwa-with-vuejs_id.md) |

@@ -311,6 +311,7 @@ Below is the dynamically updated list of all materials available in the library:
 
 | Topic | Format | Difficulty | Available Languages |
 | :--- | :--- | :--- | :--- |
+| [Building an Accessible Component Library with Vue 3](frontend/vuejs/tutorials/building-accessible-component-library-vuejs.md) | Tutorial | Advanced | [EN](frontend/vuejs/tutorials/building-accessible-component-library-vuejs.md) \| [ID](frontend/vuejs/tutorials/building-accessible-component-library-vuejs_id.md) |
 | [Building an Admin Dashboard with Vue.js](frontend/vuejs/tutorials/building-admin-dashboard-with-vuejs.md) | Tutorial | Intermediate | [EN](frontend/vuejs/tutorials/building-admin-dashboard-with-vuejs.md) \| [ID](frontend/vuejs/tutorials/building-admin-dashboard-with-vuejs_id.md) |
 | [Building an E-Commerce Storefront with Vue 3 and Pinia](frontend/vuejs/tutorials/building-ecommerce-storefront-vuejs-pinia.md) | Tutorial | Advanced | [EN](frontend/vuejs/tutorials/building-ecommerce-storefront-vuejs-pinia.md) \| [ID](frontend/vuejs/tutorials/building-ecommerce-storefront-vuejs-pinia_id.md) |
 | [Building an Offline-First PWA with Vue.js 3](frontend/vuejs/tutorials/building-offline-first-pwa-with-vuejs.md) | Tutorial | Advanced | [EN](frontend/vuejs/tutorials/building-offline-first-pwa-with-vuejs.md) \| [ID](frontend/vuejs/tutorials/building-offline-first-pwa-with-vuejs_id.md) |
